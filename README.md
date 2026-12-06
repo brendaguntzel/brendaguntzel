@@ -56,6 +56,15 @@ Hi there! My name is Brenda Brambilla Güntzel, I'm 24y and currently undergradu
     src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dbeaver/dbeaver-original.svg" 
   />
 
+  <img
+    align="left"
+    alt="SQLServer"
+    title="SQLServer"
+    width="30px"
+    style="padding-right: 10px;"
+    src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/microsoftsqlserver/microsoftsqlserver-original.svg" 
+    />
+          
   <img 
     align="left"
     alt="C"
